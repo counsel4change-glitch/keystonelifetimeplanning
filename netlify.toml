@@ -1,0 +1,59 @@
+# Rebuilt 2026-12-22 from how the live site behaved; the original file could not be downloaded.
+
+[[redirects]]
+  from = "/index.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/annuities-retirement-income.html"
+  to = "/annuities-retirement-income"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/debt-to-equity.html"
+  to = "/debt-to-equity"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/indexed-universal-life.html"
+  to = "/indexed-universal-life"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tax-free-retirement.html"
+  to = "/tax-free-retirement"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/tax-sheltered-annuities.html"
+  to = "/tax-sheltered-annuities"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/thank-you.html"
+  to = "/thank-you"
+  status = 301
+  force = true
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public,max-age=2592000"
+
+[[headers]]
+  for = "/thank-you"
+  [headers.values]
+    X-Robots-Tag = "noindex, follow"
+
+[[headers]]
+  for = "/thank-you.html"
+  [headers.values]
+    X-Robots-Tag = "noindex, follow"
+

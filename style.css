@@ -235,3 +235,6 @@ footer a{color:#ffe1a1;text-underline-offset:4px}
   html{scroll-behavior:auto}*{transition:none!important}
   .ready .rise{height:220vh}
 }
+
+/* footer social links */
+.socials{display:flex;flex-wrap:wrap;gap:2px 18px;margin-top:6px;font-size:.98rem}
